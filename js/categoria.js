@@ -143,6 +143,7 @@ window.categorias = [
       "Lesiones Culposas;Conducción en estado de ebriedad",
       "Lesiones Culposas;Daño Simple",
       "Lesiones Culposas;Desobediencia y Resistencia a la Autoridad",
+      "Lesiones Culposas;Lesiones Leves por Violencia Familiar",
       "Lesiones Culposas;Lesiones Graves",
       "Lesiones Culposas;Violación Sexual",
       "Lesiones Dolosas",
